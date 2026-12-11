@@ -163,6 +163,11 @@
     "link": "http://www.ruanyifeng.com/blog/",
     "items": [
       {
+        "title": "科技爱好者周刊（第 423 期）：密码学发生了什么事",
+        "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html",
+        "date": "2026-12-10"
+      },
+      {
         "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
         "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
         "date": "2026-12-04"
@@ -171,11 +176,6 @@
         "title": "科技爱好者周刊（第 421 期）：AI 的疯狂造富",
         "link": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html",
         "date": "2026-11-27"
-      },
-      {
-        "title": "科技爱好者周刊（第 420 期）：最分心的一年",
-        "link": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html",
-        "date": "2026-11-20"
       }
     ]
   },

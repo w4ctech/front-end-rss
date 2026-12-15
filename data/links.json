@@ -131,6 +131,11 @@
     "link": "https://www.zhangxinxu.com/wordpress",
     "items": [
       {
+        "title": "查漏补缺，今日学习CacheStorage和navigator.storage",
+        "link": "https://www.zhangxinxu.com/wordpress/2026/12/cachestorage-navigator-storage/",
+        "date": "2026-12-15"
+      },
+      {
         "title": "Loading Lazy懒加载终于可以用在音视频上啦",
         "link": "https://www.zhangxinxu.com/wordpress/2026/12/loading-lazy-video-audio/",
         "date": "2026-12-08"
@@ -149,11 +154,6 @@
         "title": "CSS终于支持random()随机函数了，等死老子了",
         "link": "https://www.zhangxinxu.com/wordpress/2026/11/css-math-random/",
         "date": "2026-11-16"
-      },
-      {
-        "title": "JS拖拽交互必用setPointerCapture方法",
-        "link": "https://www.zhangxinxu.com/wordpress/2026/11/js-drag-set-pointer-capture/",
-        "date": "2026-11-06"
       }
     ]
   },
